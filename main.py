@@ -8,12 +8,10 @@ def even_list(int_list: List[int]) -> List[int]:
     Determines if a number is even and returns an even list.
 
     Args:
-        int_list: A list of integers.
-
-    Returns:
+        int_list: A list of integers.    Returns:
         A list of even integers.
     """
-    # TODO: Implement even_list
+    return [number for number in int_list if number % 2 == 0]
     pass
 
 
